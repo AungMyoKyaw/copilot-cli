@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Official Documentation
+    url: https://docs.github.com/copilot/concepts/agents/about-copilot-cli
+    about: Check the official documentation for usage guides and FAQs
+  - name: 💬 GitHub Discussions
+    url: https://github.com/github/copilot-cli/discussions
+    about: Join community discussions and ask questions

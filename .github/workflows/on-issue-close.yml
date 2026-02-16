@@ -1,4 +1,4 @@
-name: Remove triage tab from closed issues
+name: Remove triage label from closed issues
 on:
   issues:
     types:
